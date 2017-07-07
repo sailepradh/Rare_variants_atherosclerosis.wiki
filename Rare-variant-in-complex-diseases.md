@@ -18,10 +18,10 @@ Previously, common disease common variant hypothesis have been basic focus for e
 Starting with definition on threshold there is quite a debate on  upon which a variant is categorized as rare. In Cirulli paper the basic categorization was common (5-50%), low frequency (1-5%), rare (1-0.5%) and private mutations. However, these thresholding are generally arbitrary and in probably, should be dependent upon the number of samples in population. But generally, variant are considered as rare if the minor allele frequency (MAF) is  <1% . 
 
 
-## Genetic architecture of rare variants in complex diseases
+## Genetic architecture of complex diseases
+Two major hypothesis based on the penetrance of variants in diseases are defined. Common disease common variant model (CDCV) presumes high frequency common variants in the population with low penetrance.  Common variants studies showed low effect size variants with despite high heritability. Although common variants have been associated , the causality of disease is not explained in most of diseases.  No definitive link between associated variants and causal genes. 
 
-Common variants studies showed low effect size variants with despite high heritability. Although common variants have been associated , the causality of disease is not explained in most of diseases.  No definitive link between associated variants and causal genes. 
-
+Under Common disease rare variants model it is assumed that there exists plenty of rare genetic variants each with high penetrance. It is expected to these variants to have clearer functionality as opposed to earlier common variants. 
 
 ## Different methods to explore rare variants in population
 
