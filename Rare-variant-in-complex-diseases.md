@@ -21,6 +21,4 @@ Starting with definition on threshold there is quite a debate on  upon which a v
 
 Almost all the paper talks about different technologies that are used to explore rare variants which stretches from genotype chips for specific disorders such as immunochip or metabochip to sequencing based methods from WES to WGS. 
 
-
-
 # Examples of rare variants in diseases
