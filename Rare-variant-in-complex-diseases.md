@@ -1,4 +1,4 @@
-### Date: 6th July 2017
+### Date: 6/7 th July 2017
 
 These following write ups are base on 3 review papers that gives some basic idea about implication of rare variants in complex diseases. The main idea is to understand whether the going for rare variants is right track or not.
 
