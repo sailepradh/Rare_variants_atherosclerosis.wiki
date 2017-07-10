@@ -8,6 +8,34 @@ I first uploaded downloaded the .tar files from [the link](https://swefreq.nbis.
 scp -r swegen_20161223.tar  sail@milou.uppmax.uu.se:/pica/v19/b2016018/swedgen 
 ``` 
 
+Following the extraction of tar files we now needed to get the files that would need rows that would be needed for further analysis i.e extracting rows that has been tagged "Pass" and additionally remove all the rows that overlapped with black listed variants. The next idea is how to get this?? Either we have to hard code or find the relevant softwares. However, I found the [VCFtools manual](http://vcftools.sourceforge.net/man_latest.html)
+
+There are options such as 
+
+```
+**FILTER FLAG FILTERING**
+
+--remove-filtered-all
+
+Removes all sites with a FILTER flag other than PASS.
+
+
+--recode-INFO <string> 
+--recode-INFO-all
+
+These options can be used with the above recode options to define an INFO key name to keep in the output file. This option can be used multiple times to keep more of the INFO fields. The second option is used to keep all INFO values in the original file.
+
+--bed <filename> 
+--exclude-bed <filename>
+
+Include or exclude a set of sites on the basis of a BED file. Only the first three columns (chrom, chromStart and chromEnd) are required. The BED file is expected to have a header line. A site will be kept or excluded if any part of any allele (REF or ALT) at a site is within the range of one of the BED entries.
+``` 
+
+
+
+
+
+
  
 
 
