@@ -11,7 +11,7 @@ Total nr indel sites: [not in dbSNP147] | 3,825,043 [1,001,047]
 Ts/tv ratio | 2.01
 Avg homoz SNPs [min/max] | 1,486,648 [1,332,739 / 1,578,505]
 Avg heteroz SNPs [min/max] | 2,366,095 [2,190,824 / 2,603,755]
-Avg singleton SNPs: [min/max] | 10,975 [1,030 / 31,087
+Avg singleton SNPs: [min/max] | 10,975 [1,030 / 31,087]
 
 I first applied for to access the VCF files from the database. The VCf files contains the information of the individual varaiant in the population. Before proceeding to get the rare variants from the swedish population I first had to do some filtration as  this vcf file contains all the list of including low quality ones from the population. In order to get the high quality varaints I first used the GATK pass filter and also removed the variants that were blacklisted in previous paper. 
 
