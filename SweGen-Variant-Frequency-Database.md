@@ -11,6 +11,13 @@
 * Avg heteroz SNPs [min/max] | 2,366,095 [2,190,824 / 2,603,755]
 * Avg singleton SNPs: [min/max] | 10,975 [1,030 / 31,087
 
+
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
+
+
 I first applied for to access the VCF files from the database. The VCf files contains the information of the individual varaiant in the population. Before proceeding to get the rare variants from the swedish population I first had to do some filtration as  this vcf file contains all the list of including low quality ones from the population. In order to get the high quality varaints I first used the GATK pass filter and also removed the variants that were blacklisted in previous paper. 
 
 I first uploaded downloaded the .tar files from [the link](https://swefreq.nbis.se/#/terms/) and uploaded the raw vcf files to following location in uppmax.
