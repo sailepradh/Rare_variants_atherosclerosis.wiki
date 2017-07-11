@@ -34,7 +34,7 @@ Include or exclude a set of sites on the basis of a BED file. Only the first thr
 Following the manual we find that it is easier to write a shell script. However, since it is very big as high as () it is better to run the command as the sbatch script. The main command is
 
 
-vcftools --gzvcf input_file.vcf.gz --remove-filtered-all --recode --stdout | gzip -c > output_PASS_only.vcf.gz
+`vcftools --gzvcf input_file.vcf.gz --remove-filtered-all --recode --stdout | gzip -c > output_PASS_only.vcf.gz`
 
 
 
