@@ -31,6 +31,10 @@ These options can be used with the above recode options to define an INFO key na
 
 Include or exclude a set of sites on the basis of a BED file. Only the first three columns (chrom, chromStart and chromEnd) are required. The BED file is expected to have a header line. A site will be kept or excluded if any part of any allele (REF or ALT) at a site is within the range of one of the BED entries.
 ``` 
+Following the manual we find that it is easier to write a shell script. However, since it is very big as high as () it is better to run the command as the sbatch script. The main command is
+
+
+vcftools --gzvcf input_file.vcf.gz --remove-filtered-all --recode --stdout | gzip -c > output_PASS_only.vcf.gz
 
 
 
