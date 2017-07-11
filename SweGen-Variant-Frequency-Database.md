@@ -3,6 +3,7 @@
 [This database](http://www.biorxiv.org/content/early/2016/10/17/081505) hosts the variant frequencies of 1000 Swedish individuals. The main idea of this project was to get genetic map of swedish population.  In the appendix paper the consortium has supplied with the relevant information. I am just detailing the statistics so as to be aware of the dataset, I am working with:
 
 No of sample | 1000
+--- | --- 
 * Avg coverage [min /max] | 36.7 [20.2 / 97.5]
 * Total nr SNP sites [not in dbSNP147] | 29,162,141 [8,856,354]
 * Total nr indel sites: [not in dbSNP147] | 3,825,043 [1,001,047]
