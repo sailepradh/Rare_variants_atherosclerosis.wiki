@@ -13,6 +13,7 @@ Avg homoz SNPs [min/max] | 1,486,648 [1,332,739 / 1,578,505]
 Avg heteroz SNPs [min/max] | 2,366,095 [2,190,824 / 2,603,755]
 Avg singleton SNPs: [min/max] | 10,975 [1,030 / 31,087]
 
+
 I first applied for to access the VCF files from the database. The VCf files contains the information of the individual varaiant in the population. Before proceeding to get the rare variants from the swedish population I first had to do some filtration as  this vcf file contains all the list of including low quality ones from the population. In order to get the high quality varaints I first used the GATK pass filter and also removed the variants that were blacklisted in previous paper. 
 
 I first uploaded downloaded the .tar files from [the link](https://swefreq.nbis.se/#/terms/) and uploaded the raw vcf files to following location in uppmax.
@@ -50,7 +51,25 @@ Following the manual we find that it is easier to write a shell script. However,
 `vcftools --gzvcf input_file.vcf.gz --remove-filtered-all --recode --stdout | gzip -c > output_PASS_only.vcf.gz`
 
 
+Thus using the above commands we keep only the SNPs that are tagged as PASS and don't encompass the blacklisted regions
 
+```sh
+
+module load bioinfo-tools
+module load tabix vcftools
+
+vcftools --gzvcf anon-SweGen_STR_NSPHS_1000samples_freq_hg19.vcf.gz --remove-indels --recode --recode-INFO-all --remove-filtered-all --exclude-bed /pica/v8/b2016173/INBOX/LCR-hs37d5.hg19.bed --non-ref-ac 20 --max-non-ref-ac 100 --out test
+
+bgzip -c test.recode.vcf > SNP_VCF.gz
+tabix -p vcf SNP_VCF.gz 
+
+vcftools --gzvcf anon-SweGen_STR_NSPHS_1000samples_freq_hg19.vcf.gz --keep-only-indels --recode --recode-INFO-all --remove-filtered-all --exclude-bed /pica/v8/b2016173/INBOX/LCR-hs37d5.hg19.bed  --out test
+
+bgzip -c test.recode.vcf > INDEL_VCF.gz
+tabix -p vcf INDEL_VCF.gz 
+rm -r test.recode.vcf
+
+## This command gives us only the indel and SNPs only from the Swedgen data 
 
 
 
